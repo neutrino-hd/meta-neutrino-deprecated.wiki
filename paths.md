@@ -1,31 +1,31 @@
-Cams:
+* Cams
 
 `/usr/bin/`
 
-Plugins:
+* Plugins
 
 `/var/tuxbox/plugins/`
 
-neutrino.conf:
+* neutrino.conf
 
 `/etc/neutrino/config/`
 
-sattellites.xml
+* sattellites.xml
 
 `/etc/neutrino/config/`
 
-doscam.cfg
+* doscam.cfg
 
 `/etc/neutrino/config/`
 
-bouquets.xml
+* bouquets.xml
 
 `/etc/neutrino/config/`
 
-ubouquets.xml
+* ubouquets.xml
 
 `/etc/neutrino/config/`
 
-services.xml
+* services.xml
 
 `/etc/neutrino/config/`
