@@ -29,7 +29,7 @@ We set the config example to an export variable
 
 `export TEMPLATECONF=meta-coolstream/example`
 
-Now we create the folder "build-hd2" with a shellscript (the script jumps automatic to the folder)
+Now we create the folder "build-hd2" with a shellscript (the script jumps automatic into the folder)
 
 `. ./oe-init-build-env build-hd2`
 
