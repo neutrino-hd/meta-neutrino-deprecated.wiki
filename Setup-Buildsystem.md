@@ -15,15 +15,15 @@ The hostsystem i use at this time is Ubuntu 15.10
 
 `cd yocto`
 
-`git clone git://git.yoctoproject.org/poky`
+`git clone -b pyro git://git.yoctoproject.org/poky`
 
 * Clone meta layer for neutrino and coolstream into the poky folder
 
 `cd poky`
 
-`git clone https://github.com/neutrino-hd/meta-coolstream.git`
+`git clone -b pyro https://github.com/neutrino-hd/meta-coolstream.git`
 
-`git clone https://github.com/neutrino-hd/meta-neutrino.git`
+`git clone -b pyro https://github.com/neutrino-hd/meta-neutrino.git`
 
 * We set the config example to an export variable
 
