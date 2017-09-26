@@ -2,4 +2,4 @@
 
 [Setup buildsystem] (https://github.com/neutrino-hd/meta-neutrino-deprecated/wiki/Setup-Buildsystem)
 
-[Paths] (https://github.com/neutrino-hd/meta-neutrin-odeprecated/wiki/paths)
+[Paths] (https://github.com/neutrino-hd/meta-neutrino-deprecated/wiki/paths)
