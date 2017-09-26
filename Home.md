@@ -1,5 +1,5 @@
 # Yocto Layer for building Neutrino HD Images
 
-[Setup buildsystem] (https://github.com/neutrino-hd/meta-neutrino/wiki/Setup-Buildsystem)
+[Setup buildsystem] (https://github.com/neutrino-hd/meta-neutrino-deprecated/wiki/Setup-Buildsystem)
 
-[Paths] (https://github.com/neutrino-hd/meta-neutrino/wiki/paths)
+[Paths] (https://github.com/neutrino-hd/meta-neutrin-odeprecated/wiki/paths)
